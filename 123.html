@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌸 2026 京阪櫻花終極指南 - 2人行</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&display=swap');
+        body { font-family: 'Noto Sans TC', sans-serif; background-color: #fff9fb; color: #333; scroll-behavior: smooth; }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; animation: fadeIn 0.3s ease-out; }
+        .day-tab { display: none; }
+        .day-tab.active { display: block; animation: fadeIn 0.3s ease-out; }
+        .card-shadow { box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        .gradient-pink { background: linear-gradient(135deg, #fbc2eb 0%, #a6c1ee 100%); }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+        .time-node { position: relative; padding-left: 2rem; border-left: 2px solid #fbc2eb; margin-bottom: 2rem; }
+        .time-node::before { content: ''; position: absolute; left: -9px; top: 0; width: 1rem; height: 1rem; background: #ec4899; border: 3px solid white; border-radius: 50%; }
+        .transport-info { background: #f0f7ff; border-radius: 12px; padding: 12px; font-size: 0.85rem; border-left: 4px solid #3b82f6; margin: 10px 0; line-height: 1.6; }
+        .recommend-box { background: #fff5f7; border-radius: 12px; padding: 12px; font-size: 0.85rem; border-left: 4px solid #ec4899; margin: 10px 0; line-height: 1.6; }
+        .map-btn { color: #3b82f6; text-decoration: underline; font-weight: bold; }
+        .warning-box { background: #fff1f0; border: 1px solid #ffa39e; border-radius: 12px; padding: 12px; margin: 10px 0; font-size: 0.85rem; color: #cf1322; }
+    </style>
+</head>
+<body class="pb-24">
+
+    <!-- Header -->
+    <header class="gradient-pink text-white p-8 text-center shadow-md relative">
+        <h1 class="text-3xl font-bold tracking-tight">🌸 Kyoto & Osaka 2026</h1>
+        <p class="mt-2 text-sm font-medium opacity-90">3/28 – 4/4 日本櫻花美食全手冊 (2人行)</p>
+    </header>
+
+    <!-- Main Navigation -->
+    <nav class="flex bg-white shadow-sm sticky top-0 z-50 overflow-x-auto border-b no-scrollbar">
+        <button onclick="showMainTab('itinerary', this)" class="main-tab-btn flex-none py-4 px-6 text-sm font-bold border-pink-500 text-pink-500 border-b-2">🗺️ 每日行程</button>
+        <button onclick="showMainTab('checklist', this)" class="main-tab-btn flex-none py-4 px-6 text-sm font-bold text-gray-400">📋 行前/回台須知</button>
+        <button onclick="showMainTab('etiquette', this)" class="main-tab-btn flex-none py-4 px-6 text-sm font-bold text-gray-400">🏮 禮節禁忌</button>
+        <button onclick="showMainTab('japanese', this)" class="main-tab-btn flex-none py-4 px-6 text-sm font-bold text-gray-400">🗣️ 實戰日文</button>
+        <button onclick="showMainTab('tools', this)" class="main-tab-btn flex-none py-4 px-6 text-sm font-bold text-gray-400">🛠️ 工具箱</button>
+        <button onclick="showMainTab('hotels', this)" class="main-tab-btn flex-none py-4 px-6 text-sm font-bold text-gray-400">🏨 住宿航班</button>
+    </nav>
+
+    <main class="p-4 max-w-3xl mx-auto">
+
+        <!-- (1) 行程 Sheet (Day 1 - Day 8) -->
+        <section id="itinerary" class="tab-content active">
+            <!-- Day Selector -->
+            <div class="flex overflow-x-auto space-x-2 mb-6 no-scrollbar py-2 border-b">
+                <button onclick="showDay(1, this)" class="day-btn shrink-0 w-12 h-12 rounded-xl bg-pink-500 text-white font-bold shadow-md">D1</button>
+                <button onclick="showDay(2, this)" class="day-btn shrink-0 w-12 h-12 rounded-xl bg-white text-gray-500 font-bold shadow-sm border">D2</button>
+                <button onclick="showDay(3, this)" class="day-btn shrink-0 w-12 h-12 rounded-xl bg-white text-gray-500 font-bold shadow-sm border">D3</button>
+                <button onclick="showDay(4, this)" class="day-btn shrink-0 w-12 h-12 rounded-xl bg-white text-gray-500 font-bold shadow-sm border">D4</button>
+                <button onclick="showDay(5, this)" class="day-btn shrink-0 w-12 h-12 rounded-xl bg-white text-gray-500 font-bold shadow-sm border">D5</button>
+                <button onclick="showDay(6, this)" class="day-btn shrink-0 w-12 h-12 rounded-xl bg-white text-gray-500 font-bold shadow-sm border">D6</button>
+                <button onclick="showDay(7, this)" class="day-btn shrink-0 w-12 h-12 rounded-xl bg-white text-gray-500 font-bold shadow-sm border">D7</button>
+                <button onclick="showDay(8, this)" class="day-btn shrink-0 w-12 h-12 rounded-xl bg-white text-gray-500 font-bold shadow-sm border">D8</button>
+            </div>
+
+            <!-- Day 1 -->
+            <div id="day1" class="day-tab active">
+                <div class="bg-green-50 p-5 rounded-2xl mb-6 border-l-4 border-green-500">
+                    <h3 class="font-bold text-green-800 text-lg">🎏 Day 1 | 3/28 (六) 京都：抵達與下鴨散策</h3>
+                    <p class="text-xs text-green-700">核心：下鴨神社打卡、糰子發源地、第一晚超市採買。</p>
+                </div>
+                <div class="ml-2 border-l-2 border-pink-100 pb-4">
+                    <div class="time-node"><p class="text-xs font-bold text-pink-500 uppercase">04:00</p><h4 class="font-bold">高雄機場 check in</h4></div>
+                    <div class="time-node"><p class="text-xs font-bold text-pink-500 uppercase">06:55 - 10:40</p><h4 class="font-bold">台灣虎航 IT284 ➔ 抵達關西機場</h4></div>
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-pink-500 uppercase">13:34</p>
+                        <h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=Kyoto+Station" target="_blank" class="map-btn">京都站抵達</a></h4>
+                        <div class="transport-info">🚆 [交通] 從機場搭乘 JR HARUKA 持 HARUKA 電子票。</div>
+                    </div>
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-pink-500 uppercase">14:00</p>
+                        <h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=Gion+Hana+Stay" target="_blank" class="map-btn">漢娜公寓式飯店 (Hana Stay) 寄放行李</a></h4>
+                        <div class="transport-info">🚆 [交通] 地鐵烏丸線「京都站」➔「烏丸御池」轉東西線 ➔「三條京阪站」(刷 ICOCA)。</div>
+                    </div>
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-pink-500 uppercase">15:00</p>
+                        <h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=Shimogamo+Jinja" target="_blank" class="map-btn">下鴨神社</a></h4>
+                        <div class="transport-info">🚆 [交通] 從三條京阪搭京阪電車 ➔「出町柳站」，步行前往。</div>
+                        <div class="recommend-box">📸 拍照重點：糺之森、蕾絲御守、河合神社 (美守)。<br>💡 特色：全日本第一美麗神。</div>
+                    </div>
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-pink-500 uppercase">16:30 - 17:15</p>
+                        <h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=Kamo+Mitarashi+Chaya" target="_blank" class="map-btn">加茂みたらし茶屋 (美食)</a></h4>
+                        <div class="recommend-box">🍡 必吃：醬油糰子發源地 (¥500)。<br>💡 核心：傳統經典味道。</div>
+                    </div>
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-pink-500 uppercase">18:30</p>
+                        <h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=Ginjo+Ramen+Kubota" target="_blank" class="map-btn">晚餐：吟醸らーめん 久保田</a></h4>
+                        <div class="recommend-box">🍜 必吃：肉味噌沾麵 (¥1,200)。</div>
+                    </div>
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-pink-500 uppercase">20:30 - 21:30</p>
+                        <h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=Seijo+Ishii+Kyoto+Station" target="_blank" class="map-btn">成城石井超市 (採買)</a></h4>
+                        <div class="recommend-box">🛒 地點：京都站。必買：日本草莓、小農鮮乳。</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Day 2 -->
+            <div id="day2" class="day-tab">
+                <div class="bg-pink-50 p-5 rounded-2xl mb-6 border-l-4 border-pink-500">
+                    <h3 class="font-bold text-pink-800 text-lg">👘 Day 2 | 3/29 (日) 京都：和服東山經典</h3>
+                    <p class="text-xs text-pink-700">核心：穿著和服漫步東山、祇園賞櫻、拍出人生照片。</p>
+                </div>
+                <div class="ml-2 border-l-2 border-pink-100 pb-4">
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-pink-500 uppercase">08:30</p>
+                        <h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=Riko+Kimono+Kyoto" target="_blank" class="map-btn">Riko Kimono 和服租借</a></h4>
+                        <div class="recommend-box">✨ 穿著整理、髮型設計 (約 1.5h)。[位置] 步行或搭 1 站地鐵即可到達。</div>
+                    </div>
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-pink-500 uppercase">10:00 - 12:00</p>
+                        <h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=Sannenzaka+Ninenzaka" target="_blank" class="map-btn">二三年坂・產寧坂 (打卡: 120m)</a></h4>
+                        <div class="recommend-box">📸 重點：石板坂道、町家櫻花。🍴 美食：藤菜美糰子、抹茶霜淇淋。</div>
+                    </div>
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-pink-500 uppercase">12:00 - 13:30</p>
+                        <h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=Nishiki+Market" target="_blank" class="map-btn">錦市場 (午餐)</a></h4>
+                        <div class="recommend-box">🍴 必吃：史努比茶屋、各式小吃 (¥2,500)。</div>
+                    </div>
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-pink-500 uppercase">13:30 - 15:00</p>
+                        <h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=Kiyomizu-dera" target="_blank" class="map-btn">清水寺 (打卡: 90m)</a></h4>
+                        <div class="recommend-box">📸 拍照重點：清水舞台＋櫻花海。</div>
+                    </div>
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-pink-500 uppercase">15:00 - 16:00</p>
+                        <h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=Gion+Shirakawa+Maruyama+Park" target="_blank" class="map-btn">祇園白川 & 圓山公園 (打卡: 60m)</a></h4>
+                        <div class="recommend-box">📸 重點：白川倒影、圓山公園「枝垂櫻王」。</div>
+                    </div>
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-pink-500 uppercase">16:00 - 17:00</p>
+                        <h4 class="font-bold">辻利祇園本店 & 甘黨茶屋 梅園</h4>
+                        <div class="recommend-box">🍵 必吃：抹茶聖代、長方形糰子。💡 抹茶首選推薦。</div>
+                    </div>
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-pink-500 uppercase">18:30 - 20:30</p>
+                        <h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=AWOMB+Nishikiyacho" target="_blank" class="map-btn">晚餐：AWOMB 西木屋町</a></h4>
+                        <div class="recommend-box">🍱 必吃：手織壽司 (¥3,500 - ¥5,000)。</div>
+                    </div>
+                    <div class="time-node"><p class="text-xs font-bold text-pink-500 uppercase">20:30 - 21:00</p><h4 class="font-bold">HARBS 大丸京都 (甜點)</h4><div class="recommend-box">🍰 任務：外帶水果千層蛋糕 (¥1,100)。</div></div>
+                </div>
+            </div>
+
+            <!-- Day 3 -->
+            <div id="day3" class="day-tab">
+                <div class="bg-teal-50 p-5 rounded-2xl mb-6 border-l-4 border-teal-500">
+                    <h3 class="font-bold text-teal-800 text-lg">🎋 Day 3 | 3/30 (一) 京都：嵐山與平野夜櫻</h3>
+                    <p class="text-xs text-teal-700">核心：體驗自烤樂趣、現磨特濃抹茶、唯一的夜櫻景點。</p>
+                </div>
+                <div class="ml-2 border-l-2 border-teal-100 pb-4">
+                    <div class="time-node"><p class="text-xs font-bold text-teal-500 uppercase">09:00</p><h4 class="font-bold">飯店出發 ➔ 嵐山</h4><div class="transport-info">🚆 [交通] JR 京都站 ➔ 嵯峨嵐山站。</div></div>
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-teal-500 uppercase">10:00 - 14:30</p>
+                        <h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=Arashiyama+Bamboo+Forest" target="_blank" class="map-btn">嵐山深度遊 (打卡: 4.5h)</a></h4>
+                        <div class="recommend-box">📸 拍照重點：竹林小徑、渡月橋、保津川岸。<br>🍡 美食 A：eX cafe 炭火自烤糰子 (¥1,500)。<br>🍵 美食 B：八十八良葉舍 - 特濃抹茶拿鐵＋布丁 (¥1,500)。</div>
+                    </div>
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-teal-500 uppercase">15:00 - 16:30</p>
+                        <h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=Kitano+Tenmangu" target="_blank" class="map-btn">北野天滿宮 (打卡: 90m)</a></h4>
+                        <div class="transport-info">🚆 [交通] 搭乘京福電鐵 (嵐電) ➔ 北野白梅町。</div>
+                    </div>
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-teal-500 uppercase">17:30 - 19:00</p>
+                        <h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=Hirano+Shrine+Sakura" target="_blank" class="map-btn">平野神社夜櫻 (打卡: 90m)</a></h4>
+                        <div class="recommend-box">📸 拍照重點：紅燈籠下的櫻花隧道。</div>
+                    </div>
+                    <div class="time-node"><p class="text-xs font-bold text-teal-500 uppercase">20:00 - 21:30</p><h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=Katsukura+Shijo+Teramachi" target="_blank" class="map-btn">晚餐：名代豬排 四条寺町店</a></h4></div>
+                </div>
+            </div>
+
+            <!-- Day 4 -->
+            <div id="day4" class="day-tab">
+                <div class="bg-yellow-50 p-5 rounded-2xl mb-6 border-l-4 border-yellow-500">
+                    <h3 class="font-bold text-yellow-800 text-lg">🏯 Day 4 | 3/31 (二) 京都 ➔ 大阪：移動日</h3>
+                    <p class="text-xs text-yellow-700">核心：最奢華的金箔抹茶、櫻花溪流、大阪燒肉吃到飽。</p>
+                </div>
+                <div class="ml-2 border-l-2 border-yellow-100 pb-4">
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-yellow-600 uppercase">09:30 - 11:30</p>
+                        <h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=Kinkakuji" target="_blank" class="map-btn">Check out+ 暫放行李 => 金閣寺 (打卡: 120m)</a></h4>
+                        <div class="recommend-box">📸 重點：鏡湖池倒影。🍦 必吃：金箔抹茶霜淇淋 (¥1,000)。</div>
+                    </div>
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-yellow-600 uppercase">11:30 - 13:00</p>
+                        <h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=Gontaro+Kinkakuji" target="_blank" class="map-btn">午餐：權太呂 金閣寺店</a></h4>
+                        <div class="recommend-box">🍴 必吃：天婦羅丼飯、蕎麥麵 (¥2,000)。</div>
+                    </div>
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-yellow-600 uppercase">14:00 - 15:30</p>
+                        <h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=Philosopher's+Path" target="_blank" class="map-btn">哲學之道 (打卡: 90m)</a></h4>
+                        <div class="recommend-box">📸 拍照重點：漫步櫻花溪流步道。</div>
+                    </div>
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-yellow-600 uppercase">16:30</p>
+                        <h4 class="font-bold">返回飯店取行李 ➔ 移動大阪 FDS AURA</h4>
+                        <div class="transport-info">🚆 [交通] JR 京都站 ➔ 大阪/難波。</div>
+                    </div>
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-yellow-600 uppercase">18:30 - 20:30</p>
+                        <h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=Yakiniku+Rikimaru+Shinsaibashi" target="_blank" class="map-btn">晚餐：燒肉力丸 心齋橋店</a></h4>
+                        <div class="recommend-box">🥩 必吃：炭火燒肉吃到飽 (¥5,000)。🛒 採買：LIFE 難波店超市。</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Day 5 -->
+            <div id="day5" class="day-tab">
+                <div class="bg-indigo-50 p-5 rounded-2xl mb-6 border-l-4 border-indigo-500">
+                    <h3 class="font-bold text-indigo-800 text-lg">🗼 Day 5 | 4/1 (三) 大阪：古今與夜景</h3>
+                    <p class="text-xs text-indigo-700 font-bold uppercase tracking-wider">核心：櫻花、浴衣與璀璨星空：從戰國名城到現代高空絕景</p>
+                </div>
+                <div class="ml-2 border-l-2 border-indigo-100 pb-4">
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-indigo-600 uppercase">10:00</p>
+                        <h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=Osaka+Castle" target="_blank" class="map-btn">大阪城 (打卡: 120m)</a></h4>
+                        <div class="recommend-box">📸 拍照重點：天守閣與西之丸庭園櫻花。🍴 午餐：炸牛排 もと村 (¥2,000)。</div>
+                    </div>
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-indigo-600 uppercase">15:30 - 17:00</p>
+                        <h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=Tsutenkaku+New+World" target="_blank" class="map-btn">通天閣 & 新世界 (打卡: 90m)</a></h4>
+                        <div class="recommend-box">📸 拍照重點：懷舊招牌街道、通天閣溜滑梯。</div>
+                    </div>
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-indigo-600 uppercase">17:30</p>
+                        <h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=Solaniwa+Onsen" target="_blank" class="map-btn">空庭溫泉 (弁天町)</a></h4>
+                        <div class="transport-info">🚆 [交通] JR「新今宮」➔「弁天町」。♨️ 體驗：昭和浴衣、戶外足湯。</div>
+                    </div>
+                    <div class="time-node"><p class="text-xs font-bold text-indigo-600 uppercase">21:00</p><h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=Abeno+Harukas+300" target="_blank" class="map-btn">阿倍野 Harukas 300 夜景</a></h4></div>
+                </div>
+            </div>
+
+            <!-- Day 6 -->
+            <div id="day6" class="day-tab">
+                <div class="bg-red-50 p-5 rounded-2xl mb-6 border-l-4 border-red-500">
+                    <h3 class="font-bold text-red-800 text-lg">👺 Day 6 | 4/2 (四) 大阪：勝尾寺勝運之旅</h3>
+                    <p class="text-xs text-red-700">核心：滿山達摩、梅田百貨購物圈。</p>
+                </div>
+                <div class="ml-2 border-l-2 border-red-100 pb-4">
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-red-600 uppercase">09:00 - 12:00</p>
+                        <h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=Katsuo-ji" target="_blank" class="map-btn">勝尾寺 (打卡: 180m)</a></h4>
+                        <div class="recommend-box">📸 拍照重點：祈求勝運、遍布全寺的可愛達摩。</div>
+                    </div>
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-red-600 uppercase">13:30 - 15:00</p>
+                        <h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=IZUMO+UNAGI+Umeda" target="_blank" class="map-btn">午餐：IZUMO UNAGI 梅田店</a></h4>
+                        <div class="recommend-box">🍴 必吃：視覺震撼的巨型鰻魚飯 (¥3,500)。🍰 Grenier 草莓千層派 (¥1,200)。</div>
+                    </div>
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-red-600 uppercase">18:30 - 20:30</p>
+                        <h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=Shabucho+Yakiniku" target="_blank" class="map-btn">晚餐：Shabucho しゃぶ亭</a></h4>
+                        <div class="recommend-box">🍴 必吃：一人一鍋涮涮鍋 (¥3,000)。🛒 任務：採買高級水果 (阪急百貨 B1)。</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Day 7 -->
+            <div id="day7" class="day-tab">
+                <div class="bg-blue-50 p-5 rounded-2xl mb-6 border-l-4 border-blue-500">
+                    <h3 class="font-bold text-blue-800 text-lg">🍣 Day 7 | 4/3 (五) 大阪：日本橋購物</h3>
+                    <p class="text-xs text-blue-700">核心：日本橋動漫購物、最後的燒肉派對。</p>
+                </div>
+                <div class="ml-2 border-l-2 border-blue-100 pb-4">
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-blue-600 uppercase">10:00 - 13:00</p>
+                        <h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=Kuromon+Market+Osaka" target="_blank" class="map-btn">黑門市場 & 日本橋購物</a></h4>
+                        <div class="recommend-box">🛒 任務：現烤海鮮、動漫公仔、雜貨。🍴 蛋包飯：北極星 (¥1,500)。</div>
+                    </div>
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-blue-600 uppercase">18:30 - 20:30</p>
+                        <h4 class="font-bold"><a href="https://www.google.com/maps/search/?api=1&query=Aburiya+Yakiniku" target="_blank" class="map-btn">晚餐：國產牛燒肉 あぶりや</a></h4>
+                        <div class="recommend-box">🥩 必吃：高品質燒肉吃到飽 (¥5,000)。🛒 任務：業務超市掃貨。</div>
+                    </div>
+                    <div class="time-node"><p class="text-xs font-bold text-blue-600 uppercase">21:00</p><h4 class="font-bold">買好老爺爺起司蛋糕返回飯店</h4></div>
+                </div>
+            </div>
+
+            <!-- Day 8 -->
+            <div id="day8" class="day-tab">
+                <div class="bg-gray-100 p-5 rounded-2xl mb-6 border-l-4 border-gray-500">
+                    <h3 class="font-bold text-gray-800 text-lg">✈️ Day 8 | 4/4 (六) 歸途</h3>
+                    <p class="text-xs text-gray-700">核心：帶著美味回台灣。</p>
+                </div>
+                <div class="ml-2 border-l-2 border-gray-100 pb-4">
+                    <div class="time-node"><p class="text-xs font-bold text-gray-500 uppercase">07:45</p><h4 class="font-bold">從 FDS AURA 出發 ➔ 天下茶屋站</h4><div class="transport-info">🚶 步行約 5-8 分鐘。</div></div>
+                    <div class="time-node">
+                        <p class="text-xs font-bold text-gray-500 uppercase">08:00</p>
+                        <h4 class="font-bold">天下茶屋搭乘 南海 Rapi:t</h4>
+                        <div class="transport-info">🚆 💡 <b>超級優勢：</b>就在天下茶屋站上車即可，直達機場！</div>
+                    </div>
+                    <div class="time-node"><p class="text-xs font-bold text-gray-500 uppercase">08:40</p><h4 class="font-bold">抵達關西機場 T1 ➔ 轉接駁車 T2</h4></div>
+                    <div class="time-node"><p class="text-xs font-bold text-gray-500 uppercase">10:45</p><h4 class="font-bold">樂桃 MM031 飛往高雄</h4></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- (2) 行前/回台須知 Sheet (全細節) -->
+        <section id="checklist" class="tab-content">
+            <h2 class="text-xl font-bold mb-4 text-pink-600 border-l-4 border-pink-500 pl-2">一、 出發前詳細注意事項</h2>
+            <div class="space-y-4 mb-8 text-sm">
+                <div class="bg-white p-5 rounded-2xl shadow-sm border-t-4 border-blue-400">
+                    <h3 class="font-bold text-blue-700 mb-2">1. 必備手續與文件</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-600">
+                        <li><b>Visit Japan Web (VJW)：</b>入境審查與海關申報已合併 QR Code。務必抵達前 6h 完成並截圖。</li>
+                        <li><b>預先通關：</b>2026 年起桃機部分航班支持登機前指紋/臉部採集，抵日更快。</li>
+                        <li><b>護照效期：</b>確保 6 個月以上。</li>
+                        <li><b>保險：</b>務必投保含「海外突發疾病」旅平險。</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-5 rounded-2xl shadow-sm border-t-4 border-green-400">
+                    <h3 class="font-bold text-green-700 mb-2">2. 2026 旅遊新制與交通</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-600">
+                        <li><b>退稅新制 (2026/11起)：</b>「先付後退」。機場檢查物品後再退。取消 50萬退稅上限。</li>
+                        <li><b>數位支付：</b>iPhone 加入 Suica/ICOCA 刷手機。</li>
+                        <li><b>住宿稅：</b>京都/大阪每晚另收 100~500 日圓現金。</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-5 rounded-2xl shadow-sm border-t-4 border-orange-400">
+                    <h3 class="font-bold text-orange-700 mb-2">3. 行李打包建議</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-600">
+                        <li><b>必備：</b>好走的鞋、小手帕、行動電源、摺疊購物袋。</li>
+                        <li><b>穿著：</b>洋蔥式穿法（室內暖氣強）。</li>
+                        <li><b>藥物：</b>常備藥、OK繃。禁止帶含肉製品泡麵、肉鬆。</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h2 class="text-xl font-bold mb-4 text-blue-600 border-l-4 border-blue-500 pl-2">二、 回台灣前詳細注意事項</h2>
+            <div class="space-y-4 text-sm">
+                <div class="bg-white p-5 rounded-2xl shadow-sm border-t-4 border-red-500">
+                    <h3 class="font-bold text-red-700 mb-2">1. 海關禁品 (罰款 20 萬起跳)</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-600">
+                        <li class="text-red-600 font-bold underline">絕對禁止：肉乾、肉鬆、含肉碎泡麵、犬貓食品、含肉調理包。</li>
+                        <li><b>植物：</b>生鮮水果、蔬菜、種子、帶土植物皆禁。</li>
+                        <li><b>蛋類：</b>溫泉蛋、半熟蛋類禁止。</li>
+                        <li><b>加熱菸/電子菸：</b>絕對禁止攜帶入境。</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-5 rounded-2xl shadow-sm border-t-4 border-gray-500">
+                    <h3 class="font-bold text-gray-700 mb-2">2. 限額與數量限制</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-600">
+                        <li><b>酒類：</b>每人合計 1 公升。</li>
+                        <li><b>捲菸：</b>每人 200 支 (1條)。</li>
+                        <li><b>藥品：</b>非處方藥(合利他命等)單種最多 12 瓶，總數不超 36 瓶。</li>
+                        <li><b>隱形眼鏡：</b>單一度數限 60 片，限帶一種品牌、兩種度數。</li>
+                        <li><b>現金：</b>台幣 10 萬、外幣等值 1 萬美金為限。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- (3) 禮節禁忌 Sheet (全細節) -->
+        <section id="etiquette" class="tab-content">
+            <h2 class="text-xl font-bold mb-4 text-purple-600 border-l-4 border-purple-500 pl-2">三、 日本旅遊禮節與禁忌</h2>
+            <div class="space-y-4 text-sm">
+                <div class="bg-white p-5 rounded-2xl shadow-sm border-t-4 border-purple-400">
+                    <h3 class="font-bold text-purple-700 mb-2">1. 2026 最強禁令</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-600">
+                        <li><b>京都祇園私人小巷：</b>嚴禁遊客進入。違者面臨 <span class="text-red-600 font-bold">10,000 日圓</span> 罰款。</li>
+                        <li><b>新幹線特大行李：</b>160~250cm 行李必須預約專用座位，否則收 1,000 日圓。</li>
+                        <li><b>澀谷街頭：</b>全年度 18:00 - 05:00 車站周邊禁止飲酒。</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-5 rounded-2xl shadow-sm border-t-4 border-pink-400">
+                    <h3 class="font-bold text-pink-700 mb-2">2. 飲食禮儀</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-600">
+                        <li><b>邊走邊吃：</b>視為不禮貌。請在店門口或找座位吃完。</li>
+                        <li><b>筷子禁忌：</b>禁插在飯上、禁互相傳食、禁指人。</li>
+                        <li><b>餐廳低消：</b>大多要求每位至少點一份餐。</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-5 rounded-2xl shadow-sm border-t-4 border-blue-400">
+                    <h3 class="font-bold text-blue-700 mb-2">3. 交通工具</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-600">
+                        <li><b>安靜：</b>車內手機轉靜音，嚴禁通話。交談需壓低音量。</li>
+                        <li><b>後背包：</b>擁擠時請改背胸前或放在行李架。</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-5 rounded-2xl shadow-sm border-t-4 border-indigo-400">
+                    <h3 class="font-bold text-indigo-700 mb-2">4. 溫泉泡湯</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-600">
+                        <li><b>流程：</b>先徹底洗淨身體再泡湯。</li>
+                        <li><b>毛巾：</b>不可浸入溫泉水中。</li>
+                        <li><b>刺青：</b>大面積刺青請預約私人湯屋。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- (4) 實戰日文 Sheet (擴充版) -->
+        <section id="japanese" class="tab-content">
+            <h2 class="text-xl font-bold mb-4 text-pink-600 border-l-4 border-pink-500 pl-2">四、 萬用實戰日文 (2人出遊)</h2>
+            <div class="space-y-4">
+                <!-- 萬用與社交 -->
+                <div class="bg-white p-5 rounded-2xl shadow-sm border-l-4 border-gray-400">
+                    <p class="text-xs font-bold text-gray-400 mb-2 uppercase">萬用核心</p>
+                    <div class="space-y-3 text-sm font-bold">
+                        <div class="flex justify-between"><span>不好意思/謝謝</span><b>Sumimasen</b></div>
+                        <div class="flex justify-between"><span>請給我這個</span><b>Kore o onegaishimasu</b></div>
+                        <div class="flex justify-between text-pink-600"><span>我們有兩個人</span><b>Futari desu</b></div>
+                    </div>
+                </div>
+
+                <!-- 餐廳與點餐 -->
+                <div class="bg-white p-5 rounded-2xl shadow-sm border-l-4 border-orange-400">
+                    <p class="text-xs font-bold text-orange-400 mb-2 uppercase">餐廳/點餐實戰</p>
+                    <div class="space-y-3 text-sm">
+                        <div class="p-2 border-b"><span>有中文菜單嗎？</span><br><b>Chuugokugo no menyuu wa arimasu ka?</b></div>
+                        <div class="p-2 border-b"><span>我們要點兩份這個</span><br><b>Kore o futatsu onegaishimasu.</b></div>
+                        <div class="p-2 border-b"><span>我要續點肉 (力丸/國產牛)</span><br><b>Oniku no okawari o onegaishimasu.</b></div>
+                        <div class="p-2"><span>請幫我換烤網</span><br><b>Ami o kaete kudasai.</b></div>
+                    </div>
+                </div>
+
+                <!-- 購物與搭車 -->
+                <div class="bg-white p-5 rounded-2xl shadow-sm border-l-4 border-blue-400">
+                    <p class="text-xs font-bold text-blue-400 mb-2 uppercase">購物/交通/問路</p>
+                    <div class="space-y-3 text-sm">
+                        <div class="p-2 border-b"><span>可以退稅嗎？</span><br><b>Menzei wa dekimasu ka?</b></div>
+                        <div class="p-2 border-b"><span>洗手間在哪？</span><br><b>O-tearai wa doko desu ka?</b></div>
+                        <div class="p-2 border-b"><span>這班車會到大阪嗎？</span><br><b>Kore wa Osaka ni ikimasu ka?</b></div>
+                        <div class="p-2"><span>可以幫我們拍照嗎？</span><br><b>Shashin o totte morat-te mo ii desu ka?</b></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- (5) 工具箱 Sheet (恢復 4 個) -->
+        <section id="tools" class="tab-content">
+            <h2 class="text-xl font-bold mb-4 text-indigo-600 border-l-4 border-indigo-500 pl-2">五、 實用工具箱</h2>
+            <div class="space-y-6">
+                <!-- 1. 匯率 -->
+                <div class="bg-white rounded-2xl p-6 card-shadow text-center">
+                    <h3 class="font-bold mb-4 text-gray-700 flex justify-center items-center"><i class="fa-solid fa-calculator mr-2 text-indigo-500"></i> 日幣匯率換算 (0.21)</h3>
+                    <div class="flex items-center space-x-2">
+                        <input type="number" id="jpyIn" oninput="doCalc()" class="w-1/2 p-3 border rounded-xl font-bold text-center" placeholder="日幣 JPY">
+                        <i class="fa-solid fa-arrow-right"></i>
+                        <input type="text" id="twdOut" readonly class="w-1/2 p-3 border rounded-xl font-bold text-center bg-gray-50 text-pink-500" placeholder="台幣 TWD">
+                    </div>
+                </div>
+                <!-- 2. 櫻花 3. 天氣 4. VJW -->
+                <div class="grid grid-cols-2 gap-4">
+                    <a href="https://weathernews.jp/sakura/" target="_blank" class="bg-pink-500 text-white p-4 rounded-2xl text-center shadow-lg"><i class="fa-solid fa-fan block text-2xl mb-2"></i>櫻花情報</a>
+                    <a href="https://www.accuweather.com/zh/jp/osaka-shi/225007/weather-forecast/225007" target="_blank" class="bg-blue-500 text-white p-4 rounded-2xl text-center shadow-lg"><i class="fa-solid fa-cloud-sun block text-2xl mb-2"></i>即時天氣</a>
+                    <a href="https://vjw-lp.digital.go.jp/zh-hant/" target="_blank" class="bg-black text-white p-4 rounded-2xl text-center shadow-lg col-span-2"><i class="fa-solid fa-qrcode block text-2xl mb-2"></i>Visit Japan Web 官方登入</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- (6) 住宿航班 Sheet (全內容恢復) -->
+        <section id="hotels" class="tab-content">
+            <h2 class="text-xl font-bold mb-4 text-blue-600 border-l-4 border-blue-500 pl-2">六、 住宿與航班資訊</h2>
+            
+            <div class="space-y-6">
+                <div class="space-y-4">
+                    <h3 class="font-bold text-gray-700">✈️ 航班明細</h3>
+                    <div class="bg-white p-5 rounded-2xl shadow-sm border-l-8 border-pink-400">
+                        <p class="text-xs font-bold text-pink-500 uppercase tracking-widest mb-1">去程 | 3/28 (六)</p>
+                        <p class="font-bold text-lg">台灣虎航 IT284</p>
+                        <p class="text-sm">06:55 高雄 (KHH) ➔ 10:40 關西 (KIX T1)</p>
+                    </div>
+                    <div class="bg-white p-5 rounded-2xl shadow-sm border-l-8 border-orange-400">
+                        <p class="text-xs font-bold text-orange-500 uppercase tracking-widest mb-1">回程 | 4/4 (六)</p>
+                        <p class="font-bold text-lg">樂桃航空 MM031</p>
+                        <p class="text-sm">10:45 關西 (KIX T2) ➔ 13:10 高雄 (KHH)</p>
+                    </div>
+                </div>
+
+                <div class="space-y-4">
+                    <h3 class="font-bold text-gray-700">🏨 住宿地點</h3>
+                    <div class="bg-white p-5 rounded-2xl shadow-sm border-l-8 border-indigo-400">
+                        <p class="text-xs font-bold text-indigo-500 uppercase tracking-widest mb-1">3/28 - 3/31 京都 (3晚)</p>
+                        <p class="font-bold text-lg">漢娜公寓式飯店 (Gion Hana Stay)</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Gion+Hana+Stay" target="_blank" class="text-xs text-blue-500 font-bold underline">開啟導航</a>
+                    </div>
+                    <div class="bg-white p-5 rounded-2xl shadow-sm border-l-8 border-blue-400">
+                        <p class="text-xs font-bold text-blue-500 uppercase tracking-widest mb-1">3/31 - 4/4 大阪 (4晚)</p>
+                        <p class="font-bold text-lg">FDS AURA</p>
+                        <p class="text-xs text-gray-500 italic">鄰近天下茶屋站，往機場優勢極大。</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=FDS+AURA+Osaka" target="_blank" class="text-xs text-blue-500 font-bold underline">開啟導航</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Bottom Fixed Nav -->
+    <div class="fixed bottom-4 left-1/2 -translate-x-1/2 w-11/12 max-w-lg bg-black/80 backdrop-blur-md rounded-full px-4 py-3 flex justify-between items-center text-white shadow-2xl z-[100]">
+        <button onclick="showMainTab('itinerary', null)" class="text-center flex-1"><i class="fa-solid fa-map block"></i><span class="text-[10px]">行程</span></button>
+        <button onclick="showMainTab('checklist', null)" class="text-center flex-1"><i class="fa-solid fa-list-check block"></i><span class="text-[10px]">須知</span></button>
+        <button onclick="showMainTab('etiquette', null)" class="text-center flex-1"><i class="fa-solid fa-hands-praying block"></i><span class="text-[10px]">禮節</span></button>
+        <button onclick="showMainTab('japanese', null)" class="text-center flex-1"><i class="fa-solid fa-language block"></i><span class="text-[10px]">日文</span></button>
+        <button onclick="showMainTab('tools', null)" class="text-center flex-1"><i class="fa-solid fa-toolbox block"></i><span class="text-[10px]">工具</span></button>
+    </div>
+
+    <script>
+        function showMainTab(tabId, btn) {
+            document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('active'));
+            document.querySelectorAll('.main-tab-btn').forEach(b => { 
+                b.classList.remove('border-pink-500', 'text-pink-500', 'border-b-2'); 
+                b.classList.add('text-gray-400'); 
+            });
+            document.getElementById(tabId).classList.add('active');
+            if(btn) { btn.classList.add('border-pink-500', 'text-pink-500', 'border-b-2'); btn.classList.remove('text-gray-400'); }
+            window.scrollTo({top: 0, behavior: 'smooth'});
+        }
+        function showDay(dayNum, btn) {
+            document.querySelectorAll('.day-tab').forEach(tab => tab.classList.remove('active'));
+            document.querySelectorAll('.day-btn').forEach(b => { 
+                b.classList.remove('bg-pink-500', 'text-white', 'shadow-md'); 
+                b.classList.add('bg-white', 'text-gray-500', 'border'); 
+            });
+            document.getElementById('day' + dayNum).classList.add('active');
+            btn.classList.add('bg-pink-500', 'text-white', 'shadow-md');
+            btn.classList.remove('bg-white', 'text-gray-500', 'border');
+            btn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+        }
+        function doCalc() {
+            const jpy = document.getElementById('jpyIn').value;
+            document.getElementById('twdOut').value = "NT$ " + Math.round(jpy * 0.21);
+        }
+    </script>
+</body>
+</html>
